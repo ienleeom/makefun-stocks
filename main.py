@@ -1,4 +1,5 @@
 import os, random
+random.seed(42)
 lines=[
 "AI stocks print earnings, Bitcoin prints headlines; in one year, earnings win.",
 "Bitcoin moons on belief, AI compounds on revenue; revenue ages better.",
